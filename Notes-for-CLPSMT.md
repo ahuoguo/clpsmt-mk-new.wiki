@@ -15,4 +15,4 @@ The `arithmetic.scm` abstracted to minikanren level is definitely slower than th
                              `(= x ,(int 1000000000)
                                ))))
 ```
-takes minutes in `verifyo` but is computed instantly in SMT solvers
+takes minutes (~4) in `verifyo` but is computed instantly in SMT solvers
