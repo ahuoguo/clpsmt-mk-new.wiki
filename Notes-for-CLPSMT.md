@@ -1,1 +1,1 @@
-See #2 for discussion on running Hoare Logic on minikanren
+See [#2](https://github.com/ahuoguo/clpsmt-mk-new/pull/2) for discussion on running Hoare Logic on minikanren
